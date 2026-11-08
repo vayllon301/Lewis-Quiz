@@ -30,6 +30,15 @@ A lightweight, zero-dependency spaced-repetition (SRS) and quiz practice web app
 
 3. **Data Visualization**
    - Topic 1: Fundamentals of Visualization & Semiotics
+   - Topic 2: Visual Perception, Color & Gestalt Principles
+
+   Topic 2 contains five practice questions adapted from the answer explanations in
+   the shared ChatGPT conversation `6af0d6a2-c748-83ea-ad64-9426669c9cfd`
+   ("Answer Gestalt Questions"). The original questions are screenshot attachments
+   that were unavailable without authentication, so the prompts and distractors are
+   paraphrases, not transcriptions. The blue-cone and connectedness questions use
+   narrower wording to avoid treating cone counts as a universal sensitivity measure
+   or implying that connectedness is not a visual grouping principle.
 
 ---
 

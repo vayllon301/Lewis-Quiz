@@ -1,8 +1,9 @@
 // Banco de preguntas de Data Visualization.
-// Fuente: revisión del Quiz de la semana 1 en Blackboard. `answer` es el índice de la opción correcta dentro de `options`.
+// Fuentes y adaptaciones: README.md. `answer` es el índice de la opción correcta dentro de `options`.
 
 const DV_TOPICS = [
   { id: 1, name: 'Tema 1 · Fundamentos de la visualización y semiótica' },
+  { id: 2, name: 'Tema 2 · Percepción visual, color y principios Gestalt' },
 ];
 
 const DV_QUESTIONS = [
@@ -22,6 +23,21 @@ const DV_QUESTIONS = [
   { id: 'dv1-05', topic: 1, q: 'Which of the following is a characteristic of arbitrary representation?',
     options: ['Its interpretation depends on culture identified with the reader.', 'It is hard to forget.', 'It has high sensory immediacy.', 'Can be understood without training.'], answer: 0,
     explain: 'Su interpretación depende de la cultura del lector. Las otras tres describen representaciones sensoriales: las arbitrarias se olvidan fácilmente, tienen poca inmediatez sensorial y requieren aprendizaje.' },
+  { id: 'dv2-01', topic: 2, q: 'Which color is associated with the least numerous type of cone in the human retina?',
+    options: ['Blue.', 'Green.', 'Red.'], answer: 0,
+    explain: 'Los conos S, sensibles a las longitudes de onda cortas asociadas al azul, son menos numerosos que los conos M y L. Su menor número no implica que toda percepción del azul sea menos sensible en cualquier condición.' },
+  { id: 'dv2-02', topic: 2, q: 'Which of the following was introduced later as a Gestalt grouping principle?',
+    options: ['Connectedness.', 'Proximity.', 'Figure-ground.', 'Closure.'], answer: 0,
+    explain: 'La conectividad se incorporó después de los principios clásicos de la Gestalt. También es un principio de agrupación visual: los elementos conectados se perciben como una unidad.' },
+  { id: 'dv2-03', topic: 2, q: 'Which Gestalt principle helps enclosed shapes in Euler diagrams to be perceived as sets?',
+    options: ['Closure.', 'Proximity.', 'Similarity.', 'Continuity.'], answer: 0,
+    explain: 'El cierre permite percibir una figura delimitada como una unidad. En los diagramas de Euler, las regiones cerradas representan conjuntos y delimitan sus elementos.' },
+  { id: 'dv2-04', topic: 2, q: 'In a bubble plot, which aspect of each bubble should be proportional to the quantity represented?',
+    options: ['Area.', 'Radius.', 'Diameter.', 'Circumference.'], answer: 0,
+    explain: 'El área de cada burbuja debe ser proporcional al valor representado. Como el área es πr², el radio debe variar con la raíz cuadrada del valor; escalar el radio directamente exageraría las diferencias.' },
+  { id: 'dv2-05', topic: 2, q: 'A CIE chromaticity diagram represents hue, saturation, and luminance.',
+    options: TF, answer: 1,
+    explain: 'Un diagrama de cromaticidad CIE representa la cromaticidad (relacionada con el tono y la saturación), pero no la luminancia. En el espacio CIE xyY, la luminancia se conserva por separado en Y.' },
 ];
 
 SUBJECTS.push({ id: 'dv', name: 'Data Visualization', topics: DV_TOPICS, questions: DV_QUESTIONS });
