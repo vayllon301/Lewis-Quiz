@@ -98,6 +98,7 @@ const I18N = {
     dm_t7: 'Tema 7 · Publicidad online y algoritmo BALANCE',
     dv_t1: 'Tema 1 · Fundamentos de la visualización y semiótica',
     dv_t2: 'Tema 2 · Percepción visual, color y principios Gestalt',
+    dv_t3: 'Tema 3 · Mapas y proyecciones',
     final_mock_name: 'Final Mock Exam',
     final_mock_desc: 'Examen oficial de práctica de 40 preguntas · 1 punto cada una',
 
@@ -413,6 +414,7 @@ const I18N = {
     dm_t7: 'Topic 7 · Online Advertising & BALANCE Algorithm',
     dv_t1: 'Topic 1 · Visualization Foundations & Semiotics',
     dv_t2: 'Topic 2 · Visual Perception, Color & Gestalt Principles',
+    dv_t3: 'Topic 3 · Maps & Projections',
     final_mock_name: 'Final Mock Exam',
     final_mock_desc: 'Official 40-question practice final · 1 point each',
 

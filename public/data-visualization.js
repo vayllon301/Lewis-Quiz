@@ -4,6 +4,8 @@
 const DV_TOPICS = [
   { id: 1, name: 'Tema 1 · Fundamentos de la visualización y semiótica' },
   { id: 2, name: 'Tema 2 · Percepción visual, color y principios Gestalt' },
+  { id: 3, name: 'Tema 3 · Mapas y proyecciones' },
+
 ];
 
 const DV_QUESTIONS = [
@@ -38,6 +40,22 @@ const DV_QUESTIONS = [
   { id: 'dv2-05', topic: 2, q: 'A CIE chromaticity diagram represents hue, saturation, and luminance.',
     options: TF, answer: 1,
     explain: 'Un diagrama de cromaticidad CIE representa la cromaticidad (relacionada con el tono y la saturación), pero no la luminancia. En el espacio CIE xyY, la luminancia se conserva por separado en Y.' },
+  // ---------- Tema 3: preguntas adaptadas de las respuestas de la conversación ----------
+  { id: 'dv3-01', topic: 3, q: 'Which map uses symbols of different sizes to represent quantitative values at individual locations?',
+    options: ['Proportional symbol map.', 'Choropleth map.', 'Point distribution map.', 'Heatmap.'], answer: 0,
+    explain: 'Un mapa de símbolos proporcionales representa valores cuantitativos mediante símbolos cuyo tamaño varía con el valor.' },
+  { id: 'dv3-02', topic: 3, q: 'Which map type can show the geographic locations of individual hospitals across Illinois?',
+    options: ['Point distribution map.', 'Choropleth map.', 'Cartogram.', 'Flow map.'], answer: 0,
+    explain: 'Un mapa de distribución de puntos puede mostrar la ubicación de cada hospital mediante un punto.' },
+  { id: 'dv3-03', topic: 3, q: 'The Mercator projection preserves local angles.',
+    options: TF, answer: 0,
+    explain: 'La proyección de Mercator es conforme: conserva los ángulos localmente, aunque distorsiona las áreas.' },
+  { id: 'dv3-04', topic: 3, q: 'Choropleth maps are generally best suited to displaying raw counts rather than normalized values.',
+    options: TF, answer: 1,
+    explain: 'Los mapas coropléticos suelen ser más adecuados para valores normalizados, como tasas, porcentajes o densidades, que para recuentos absolutos.' },
+  { id: 'dv3-05', topic: 3, q: 'A heatmap and a choropleth map represent geographic data in the same way.',
+    options: TF, answer: 1,
+    explain: 'Un mapa de calor usa color para mostrar intensidad o densidad; un mapa coroplético colorea áreas geográficas definidas según sus valores.' },
 ];
 
 SUBJECTS.push({ id: 'dv', name: 'Data Visualization', topics: DV_TOPICS, questions: DV_QUESTIONS });
