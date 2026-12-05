@@ -30,10 +30,21 @@ A lightweight, zero-dependency spaced-repetition (SRS) and quiz practice web app
 
 3. **Data Visualization**
    - Topic 1: Fundamentals of Visualization & Semiotics
-   - Topic 2: Visual Perception, Color & Gestalt Principles
-   - Topic 3: Maps & Projections
+   - Topic 2: Design Process & Visual Encoding
+   - Topic 3: Visual Perception, Color & Gestalt Principles
+   - Topic 4: Maps & Projections
+   - Topic 5: Distributions: Histograms, Density & Boxplots
+   - Topic 6: Multidimensional Data & Dimensionality Reduction
+   - Topic 7: Trees, Graphs & Data Structures
 
-   Topic 2 contains five practice questions adapted from the answer explanations in
+   Topics 2 and 5–7, plus the heatmap question in Topic 4, come from the course's
+   QuizForge export (`data-visualization.json`), with explanations translated to
+   Spanish. Two export questions relied on images that are not in this repo: the
+   boxplot question describes the boxplot in words, and the PCA question works from
+   its text options alone.
+
+   Topic 3 (question ids `dv2-*`, Topic 2 before the course was split into seven
+   topics) contains five practice questions adapted from the answer explanations in
    the shared ChatGPT conversation `6af0d6a2-c748-83ea-ad64-9426669c9cfd`
    ("Answer Gestalt Questions"). The original questions are screenshot attachments
    that were unavailable without authentication, so the prompts and distractors are
@@ -41,7 +52,7 @@ A lightweight, zero-dependency spaced-repetition (SRS) and quiz practice web app
    narrower wording to avoid treating cone counts as a universal sensitivity measure
    or implying that connectedness is not a visual grouping principle.
 
-   Topic 3 contains five practice questions paraphrased from the answer explanations in
+   Topic 4 (question ids `dv3-*`) contains five practice questions paraphrased from the answer explanations in
    the ChatGPT conversation `6af644b1-30d4-83e9-9dc7-fd58f1a95f62`
    ("Map Answers Correction"). The original questions are images; prompts and
    distractors are adaptations rather than transcriptions.
